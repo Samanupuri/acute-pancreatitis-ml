@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Artificial Intelligence and Machine Learning in Acute Pancreatitis"
+type: software
+authors:
+  - family-names: Puri
+    given-names: Samanu
+    affiliation: "J.C. Bose University of Science & Technology, YMCA, Faridabad"
+contact:
+  - family-names: Bhatia
+    given-names: Komal
+    affiliation: "J.C. Bose University of Science & Technology, YMCA, Faridabad"
+date-released: 2026-12-08
+license: MIT
+abstract: >-
+  Design and evaluation of a multimodal, dynamically updating and explainable
+  machine learning framework for severity and complication prediction in acute
+  pancreatitis, developed on MIMIC-IV and externally tested on eICU. M.Tech
+  dissertation (design phase; no trained models yet).

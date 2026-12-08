@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+build/
+dist/
+
+# Patient-level data (credentialed PhysioNet datasets; never commit)
+data/*
+!data/README.md
+*.csv
+*.csv.gz
+*.parquet
+*.feather
+*.pkl
+*.db
+*.sqlite
+
+# Models and outputs
+models/
+outputs/
+runs/
+*.pt
+*.pth
+*.joblib
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+.env
